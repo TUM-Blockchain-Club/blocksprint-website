@@ -25,3 +25,4 @@ If pnpm reports ignored build scripts, approve only the required dependency scri
 - Keep project-specific reusable components under `src/lib/components`.
 - Prefer small, focused changes that match the existing SvelteKit and Tailwind structure.
 - Document notable setup or architecture changes in Markdown under `docs/`.
+- Keep production deployments triggered by pushes to `main` or `workflow_dispatch` only; `repository_dispatch` can feed Vercel deployment events back into deployment loops.
