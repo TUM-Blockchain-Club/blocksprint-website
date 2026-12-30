@@ -1,14 +1,13 @@
 <script>
-	import deloitte from '$lib/img/deloitte.svg';
-	import solanabeach from '$lib/img/solanabeach.svg';
-	import wmdatenservice from '$lib/img/wmdatenservice.svg';
-	import bosch from '$lib/img/bosch.svg';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import deloitte from '#lib/img/deloitte.svg';
+	import solanabeach from '#lib/img/solanabeach.svg';
+	import wmdatenservice from '#lib/img/wmdatenservice.svg';
+	import bosch from '#lib/img/bosch.svg';
 	import { blur } from 'svelte/transition';
-	import sührer from '$lib/img/sührer.jpeg';
-	import albrecht from '$lib/img/albrecht.jpeg';
-	import ducau from '$lib/img/ducau.jpeg';
-	import busch from '$lib/img/busch.jpeg';
+	import sührer from '#lib/img/sührer.jpeg';
+	import albrecht from '#lib/img/albrecht.jpeg';
+	import ducau from '#lib/img/ducau.jpeg';
+	import busch from '#lib/img/busch.jpeg';
 
 	const testimonials = [
 		{
@@ -59,12 +58,12 @@
 		What our partners say about us
 	</p>
 	<div class="grid grid-cols-1 gap-[1px] bg-zinc-900 sm:grid-cols-2">
-		{#each testimonials as testimonial}
+		{#each testimonials as testimonial (testimonial.author)}
 			<div class="items-left flex flex-col gap-10 bg-zinc-950 px-3 py-10 sm:p-10">
 				<div class="flex w-fit">
 					<img src={testimonial.companyLogo} alt={testimonial.companyName} class="h-6" />
 				</div>
-				<p class="text max-w-md text-[15px] italic text-muted-foreground">
+				<p class="text max-w-md text-[15px] text-muted-foreground italic">
 					{testimonial.quote}
 				</p>
 				<div class="mt-auto flex items-center justify-between gap-4">

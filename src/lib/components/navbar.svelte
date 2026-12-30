@@ -1,40 +1,31 @@
 <script>
-	import { Button } from '$lib/components/ui/button/index.js';
-	import { scramble } from '$lib/utils/scramble.js';
-	import tbc from '$lib/img/tbc.svg';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import { scramble } from '#lib/utils/scramble.js';
+	import tbc from '#lib/img/tbc.svg';
 	import { Menu, X } from '@lucide/svelte';
 	import { goto } from '$app/navigation';
-	import { page } from '$app/stores';
-	import { onMount } from 'svelte';
-	import { text } from '@sveltejs/kit';
+	import { resolve } from '$app/paths';
+	import { page } from '$app/state';
 
 	let menuOpen = $state(false);
-	let currentPage = $state('');
+	let currentPage = $derived(page.url.pathname);
 
 	$effect(() => {
 		document.body.style.overflow = menuOpen ? 'hidden' : '';
-	});
-
-	$effect(() => {
-		currentPage = $page.url.pathname;
-	});
-
-	onMount(() => {
-		currentPage = $page.url.pathname;
 	});
 </script>
 
 <header
 	class:h-dvh={menuOpen}
 	class:pb-5={menuOpen}
-	class="fixed top-0 z-50 w-full bg-zinc-950 bg-opacity-60 px-3 pt-5 backdrop-blur-xl md:px-5"
+	class="fixed top-0 z-50 w-full bg-zinc-950/60 px-3 pt-5 backdrop-blur-xl md:px-5"
 >
 	<nav
 		class:h-full={menuOpen}
 		class="z-50 mx-auto h-12 w-full rounded-2xl border border-zinc-800 px-3 py-2 transition-all duration-300 sm:max-w-6xl"
 	>
 		<div class="flex w-full items-center justify-between">
-			<a href="/" class="flex items-center justify-center gap-2">
+			<a href={resolve('/')} class="flex items-center justify-center gap-2">
 				<img src={tbc} alt="TUM Blockchain Club" class="h-7 w-7" />
 				<p class="hidden text-foreground sm:flex">TUM BLOCKCHAIN CLUB</p>
 			</a>
@@ -42,7 +33,7 @@
 			<div class="flex gap-4 lg:gap-8">
 				<div class="hidden items-center gap-4 text-sm md:flex lg:gap-8">
 					<a
-						href="/projects"
+						href={resolve('/projects')}
 						class:text-foreground={currentPage.endsWith('/projects')}
 						class:text-muted-foreground={!currentPage.endsWith('/projects')}
 						class="w-[53px] overflow-hidden whitespace-nowrap hover:text-foreground"
@@ -55,7 +46,7 @@
 						Projects
 					</a>
 					<a
-						href="/applicants"
+						href={resolve('/applicants')}
 						class:text-foreground={currentPage.endsWith('/applicants')}
 						class:text-muted-foreground={!currentPage.endsWith('/applicants')}
 						class="w-[68px] overflow-hidden whitespace-nowrap hover:text-foreground"
@@ -68,7 +59,7 @@
 						Applicants
 					</a>
 					<a
-						href="/partners"
+						href={resolve('/partners')}
 						class:text-foreground={currentPage.endsWith('/partners')}
 						class:text-muted-foreground={!currentPage.endsWith('/partners')}
 						class="w-[55px] overflow-hidden whitespace-nowrap hover:text-foreground"
@@ -81,7 +72,7 @@
 						Partners
 					</a>
 					<a
-						href="/about"
+						href={resolve('/about')}
 						class:text-foreground={currentPage.endsWith('/about')}
 						class:text-muted-foreground={!currentPage.endsWith('/about')}
 						class="w-[39px] overflow-hidden whitespace-nowrap hover:text-foreground"
@@ -107,9 +98,9 @@
 				</div>
 
 				<div class="flex h-8 items-center md:gap-4">
-					<Button href="mailto:industry@tum-blockchain.com" class="flex h-8 text-sm"
-						>Contact Us</Button
-					>
+					<Button href="mailto:industry@tum-blockchain.com" class="flex h-8 text-sm">
+						Contact Us
+					</Button>
 					<Button
 						variant="invisible"
 						class="flex items-center justify-center md:hidden"
@@ -131,39 +122,47 @@
 			<div class="mt-10 flex w-full flex-col gap-4">
 				<Button
 					onclick={() => {
-						goto('/projects');
+						goto(resolve('/projects'));
 						menuOpen = false;
 					}}
 					class="w-fit text-base"
-					variant="link">PROJECTS</Button
+					variant="link"
 				>
+					PROJECTS
+				</Button>
 				<Button
 					onclick={() => {
-						goto('/applicants');
+						goto(resolve('/applicants'));
 						menuOpen = false;
 					}}
 					class="w-fit text-base"
-					variant="link">APPLICANTS</Button
+					variant="link"
 				>
+					APPLICANTS
+				</Button>
 				<Button
 					onclick={() => {
-						goto('/partners');
+						goto(resolve('/partners'));
 						menuOpen = false;
 					}}
 					class="w-fit text-base"
-					variant="link">PARTNERS</Button
+					variant="link"
 				>
+					PARTNERS
+				</Button>
 				<Button
 					onclick={() => {
-						goto('/about');
+						goto(resolve('/about'));
 						menuOpen = false;
 					}}
 					class="w-fit text-base"
-					variant="link">ABOUT</Button
+					variant="link"
 				>
-				<Button href="https://tum-blockchain.com" class="w-fit text-base" variant="link"
-					>CLUB</Button
-				>
+					ABOUT
+				</Button>
+				<Button href="https://tum-blockchain.com" class="w-fit text-base" variant="link">
+					CLUB
+				</Button>
 			</div>
 		{/if}
 	</nav>

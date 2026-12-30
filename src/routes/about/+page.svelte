@@ -1,22 +1,20 @@
 <script>
-	import Footer from '$lib/components/footer.svelte';
-	import Timeline from '$lib/components/timeline.svelte';
-	import { ChevronRight, Key, Telescope, Linkedin } from '@lucide/svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import LinkedinIcon from '#lib/components/icons/linkedin.svelte';
+	import Timeline from '#lib/components/timeline.svelte';
+	import { Telescope } from '@lucide/svelte';
 	import { blur } from 'svelte/transition';
-	import giga from '$lib/img/gigachad.jpeg';
-	import daniel from '$lib/img/daniel.jpg';
-	import aysenur from '$lib/img/aysenur.jpg';
-	import ekaterina from '$lib/img/ekaterina.png';
-	import daniil from '$lib/img/daniil.jpg';
-	import tian from '$lib/img/tian.jpg';
-	import ji from '$lib/img/ji.jpeg';
-	import felix from '$lib/img/felix.png';
-	import thomas from '$lib/img/thomas.png';
-	import hofmann from '$lib/img/hofmann.jpg';
-	import georg from '$lib/img/georg.jpg';
-	import laura from '$lib/img/laura.jpg';
-	import anoushk from '$lib/img/anoushk.jpg';
+	import daniel from '#lib/img/daniel.jpg';
+	import aysenur from '#lib/img/aysenur.jpg';
+	import ekaterina from '#lib/img/ekaterina.png';
+	import daniil from '#lib/img/daniil.jpg';
+	import tian from '#lib/img/tian.jpg';
+	import ji from '#lib/img/ji.jpeg';
+	import felix from '#lib/img/felix.png';
+	import thomas from '#lib/img/thomas.png';
+	import hofmann from '#lib/img/hofmann.jpg';
+	import georg from '#lib/img/georg.jpg';
+	import laura from '#lib/img/laura.jpg';
+	import anoushk from '#lib/img/anoushk.jpg';
 
 	let milestones = [
 		{
@@ -147,7 +145,7 @@
 		and groundbreaking companies, driving innovation for the future of the industry.
 	</p>
 	<div class="grid grid-cols-2 gap-[1px] bg-zinc-900 md:grid-cols-3 lg:grid-cols-4">
-		{#each members as member}
+		{#each members as member (member.name)}
 			<div class="flex flex-col justify-between bg-zinc-950 p-8 lg:p-10">
 				<div class="items-left flex flex-col justify-center">
 					<img src={member.image} alt={member.name} class="w-full rounded-lg" />
@@ -158,7 +156,7 @@
 						rel="noopener"
 						class="mt-1 w-fit text-sm text-muted-foreground transition-colors hover:text-foreground"
 					>
-						<Linkedin class="h-5 w-5" />
+						<LinkedinIcon class="h-5 w-5" />
 					</a>
 				</div>
 				<div></div>

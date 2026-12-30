@@ -1,7 +1,5 @@
 <script>
-	import fattbc from '$lib/img/fattbc.svg';
-	import fatindustry from '$lib/img/fatindustry.svg';
-	import Button from '$lib/components/ui/button/button.svelte';
+	import fatindustry from '#lib/img/fatindustry.svg';
 	import { onMount } from 'svelte';
 
 	let mounted = false;
@@ -25,18 +23,22 @@
 								href="https://www.tum-blockchain.com/imprint"
 								target="_blank"
 								rel="noopener"
-								class="mb-4 text-sm text-muted-foreground hover:underline">Imprint</a
+								class="mb-4 text-sm text-muted-foreground hover:underline"
 							>
+								Imprint
+							</a>
 							<a
 								href="https://drive.google.com/file/d/1TcXdGF5jARyVKreqJ4ht3Q2ICGOEuyPt/view"
 								class="mb-4 text-sm text-muted-foreground hover:underline"
 							>
-								Privacy</a
-							>
+								Privacy
+							</a>
 							<a
 								href="mailto:industry@tum-blockchain.com"
-								class="mb-4 text-sm text-muted-foreground hover:underline">Contact</a
+								class="mb-4 text-sm text-muted-foreground hover:underline"
 							>
+								Contact
+							</a>
 						</div>
 						<div class="flex flex-col">
 							<p class="mb-8 text-sm text-foreground">Connect</p>
@@ -44,26 +46,34 @@
 								href="https://x.com/tbc_munich"
 								target="_blank"
 								rel="noopener"
-								class="mb-4 text-sm text-muted-foreground hover:underline">Twitter</a
+								class="mb-4 text-sm text-muted-foreground hover:underline"
 							>
+								Twitter
+							</a>
 							<a
 								href="https://www.linkedin.com/company/tum-blockchain-club/"
 								target="_blank"
 								rel="noopener"
-								class="mb-4 text-sm text-muted-foreground hover:underline">LinkedIn</a
+								class="mb-4 text-sm text-muted-foreground hover:underline"
 							>
+								LinkedIn
+							</a>
 							<a
 								href="https://www.instagram.com/tumblockchain/"
 								target="_blank"
 								rel="noopener"
-								class="mb-4 text-sm text-muted-foreground hover:underline">Instagram</a
+								class="mb-4 text-sm text-muted-foreground hover:underline"
 							>
+								Instagram
+							</a>
 							<a
 								href="https://discord.gg/kqwYF2cHb9"
 								target="_blank"
 								rel="noopener"
-								class="mb-4 text-sm text-muted-foreground hover:underline">Discord</a
+								class="mb-4 text-sm text-muted-foreground hover:underline"
 							>
+								Discord
+							</a>
 						</div>
 					</div>
 				</div>

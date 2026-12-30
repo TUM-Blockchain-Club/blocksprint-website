@@ -1,6 +1,6 @@
 <script>
 	import { Accordion as AccordionPrimitive } from 'bits-ui';
-	import { cn } from '$lib/utils.js';
+	import { cn } from '#lib/utils.js';
 
 	let { ref = $bindable(null), class: className, children, ...restProps } = $props();
 </script>
@@ -13,7 +13,7 @@
 	)}
 	{...restProps}
 >
-	<div class="pb-4 pt-0">
+	<div class="pt-0 pb-4">
 		{@render children?.()}
 	</div>
 </AccordionPrimitive.Content>

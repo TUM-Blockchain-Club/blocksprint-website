@@ -1,40 +1,22 @@
 <script>
-	import Footer from '$lib/components/footer.svelte';
-	import Partners from '$lib/components/partners.svelte';
 	import { blur } from 'svelte/transition';
-	import {
-		ChevronRight,
-		Key,
-		Telescope,
-		Users,
-		Award,
-		Phone,
-		Briefcase,
-		Handshake,
-		Target,
-		Blocks,
-		GraduationCap,
-		HandCoins,
-		PocketKnife,
-		Rocket
-	} from '@lucide/svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
-	import bosch from '$lib/img/bosch.svg';
-	import deloitte from '$lib/img/deloitte.svg';
-	import solanabeach from '$lib/img/solanabeach.svg';
-	import superteamgermany from '$lib/img/superteamgermany.svg';
-	import wmdatenservice from '$lib/img/wmdatenservice.svg';
-	import stablelab from '$lib/img/stablelab.svg';
-	import munichre from '$lib/img/munichre.svg';
-	import boersestuttgart from '$lib/img/boersestuttgart.svg';
-	import stakingfacilities from '$lib/img/stakingfacilities.svg';
-	import hauck from '$lib/img/hauck.svg';
-	import rolandberger from '$lib/img/rolandberger.svg';
-	import pwc from '$lib/img/pwc.svg';
-	import bitvavo from '$lib/img/bitvavo.svg';
-	import herita from '$lib/img/herita.svg';
-	import spacecomputer from '$lib/img/space_computer.svg';
-	import dgnexolution from '$lib/img/dg_nexolution.svg';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import bosch from '#lib/img/bosch.svg';
+	import deloitte from '#lib/img/deloitte.svg';
+	import solanabeach from '#lib/img/solanabeach.svg';
+	import superteamgermany from '#lib/img/superteamgermany.svg';
+	import wmdatenservice from '#lib/img/wmdatenservice.svg';
+	import stablelab from '#lib/img/stablelab.svg';
+	import munichre from '#lib/img/munichre.svg';
+	import boersestuttgart from '#lib/img/boersestuttgart.svg';
+	import stakingfacilities from '#lib/img/stakingfacilities.svg';
+	import hauck from '#lib/img/hauck.svg';
+	import rolandberger from '#lib/img/rolandberger.svg';
+	import pwc from '#lib/img/pwc.svg';
+	import bitvavo from '#lib/img/bitvavo.svg';
+	import herita from '#lib/img/herita.svg';
+	import spacecomputer from '#lib/img/space_computer.svg';
+	import dgnexolution from '#lib/img/dg_nexolution.svg';
 </script>
 
 <div
@@ -69,10 +51,10 @@
 				<img src={herita} alt="Herita" class="h-4" />
 			</div>
 			<h2 class="mt-2 text-xl font-semibold text-foreground sm:text-2xl md:text-3xl">
-				Blockchain Strategy, Prototyping and Security Foundations 
+				Blockchain Strategy, Prototyping and Security Foundations
 			</h2>
 			<p class="text max-w-md text-sm text-muted-foreground sm:text-base md:text-lg">
-				Define Herita’s blockchain strategy and validate key concepts through prototypes while 
+				Define Herita’s blockchain strategy and validate key concepts through prototypes while
 				simultaneously laying foundations for ISO 27001-aligned, bank-grade security infrastructure.
 			</p>
 			<div class="flex gap-3">
@@ -81,8 +63,10 @@
 					target="_blank"
 					rel="noopener"
 					class="w-fit text-sm"
-					variant="secondary">Learn More</Button
+					variant="secondary"
 				>
+					Learn More
+				</Button>
 			</div>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
@@ -93,9 +77,9 @@
 				Orbitport Platform Expansion
 			</h2>
 			<p class="text max-w-md text-sm text-muted-foreground sm:text-base md:text-lg">
-				Extend Orbitport, Space Computer’s gateway between Earth and orbital infrastructure 
-				by expanding and integrating additional ground station providers, 
-				improving platform capabilities and exploring partnerships with future ground station partners.
+				Extend Orbitport, Space Computer’s gateway between Earth and orbital infrastructure by
+				expanding and integrating additional ground station providers, improving platform
+				capabilities and exploring partnerships with future ground station partners.
 			</p>
 			<div class="flex gap-3">
 				<Button
@@ -103,8 +87,10 @@
 					target="_blank"
 					rel="noopener"
 					class="w-fit text-sm"
-					variant="secondary">Learn More</Button
+					variant="secondary"
 				>
+					Learn More
+				</Button>
 			</div>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
@@ -115,8 +101,8 @@
 				Web3 Loyalty Platform Enhancement
 			</h2>
 			<p class="text max-w-md text-sm text-muted-foreground sm:text-base md:text-lg">
-				Analyze, stabilize and further develop an existing Web3-based loyalty platform, 
-				reducing external dependencies and preparing it for production use.
+				Analyze, stabilize and further develop an existing Web3-based loyalty platform, reducing
+				external dependencies and preparing it for production use.
 			</p>
 			<div class="flex gap-3">
 				<Button
@@ -124,8 +110,10 @@
 					target="_blank"
 					rel="noopener"
 					class="w-fit text-sm"
-					variant="secondary">Learn More</Button
+					variant="secondary"
 				>
+					Learn More
+				</Button>
 			</div>
 		</div>
 		<div class="hidden bg-zinc-950 sm:block"></div>
@@ -157,8 +145,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -178,8 +168,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -197,8 +189,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -213,8 +207,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 	</div>
 </div>
@@ -248,8 +244,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -269,8 +267,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -291,8 +291,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -304,16 +306,18 @@
 			<p class="text max-w-md text-sm text-muted-foreground sm:text-base md:text-lg">
 				A software monitoring system for cryptocurrencies.
 				<br /><br />
-				The team developed an automated system to improve monitoring, compliance, and risk detection
-				for cryptocurrency listings, ensuring regulatory compliance and optimizing resource efficiency.
+				The team developed an automated system to improve monitoring, compliance, and risk detection for
+				cryptocurrency listings, ensuring regulatory compliance and optimizing resource efficiency.
 			</p>
 			<Button
 				href="https://tum-blockchain.notion.site/B-rse-Stuttgart-Automated-Asset-Monitoring-d68f776c002a4655baad28e25bbdf79a?pvs=4"
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -333,8 +337,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -356,8 +362,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 	</div>
 </div>
@@ -389,8 +397,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -411,8 +421,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -433,8 +445,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
 			<div class="flex w-fit">
@@ -454,8 +468,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 	</div>
 </div>
@@ -488,8 +504,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 
 		<div class="items-left flex flex-col gap-5 bg-zinc-950 px-3 py-10 sm:p-10">
@@ -511,8 +529,10 @@
 				target="_blank"
 				rel="noopener"
 				class="w-fit text-sm"
-				variant="secondary">Learn More</Button
+				variant="secondary"
 			>
+				Learn More
+			</Button>
 		</div>
 	</div>
 </div>

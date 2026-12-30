@@ -14,4 +14,11 @@ overrides:
   'postcss@8': ^8.5.23
   'semver@7': ^7.8.6
   'source-map-js@1': ^1.2.2
-  'tar@7': ^7.5.24
+  # tar 7 has no fixed release; @mapbox/node-pre-gyp (via @vercel/nft) still asks for it.
+  'tar@7': ^8.1.6
+
+# bits-ui 2 depends on runed 0.35, whose optional Kit peer still says ^2. Only its
+# "runed/kit" entry point uses Kit, and bits-ui does not import that.
+peerDependencyRules:
+  allowedVersions:
+    'runed>@sveltejs/kit': '3'

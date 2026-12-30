@@ -1,11 +1,12 @@
 <script>
-	import { Button } from '$lib/components/ui/button/index.js';
-	import { fade, blur } from 'svelte/transition';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import { blur } from 'svelte/transition';
 	import { onMount } from 'svelte';
+	import { resolve } from '$app/paths';
 	import { Key, Telescope } from '@lucide/svelte';
-	import Partners from '$lib/components/partners.svelte';
-	import Testimonials from '$lib/components/testimonials.svelte';
-	import TalentPoolButton from '$lib/components/talentpool-button.svelte';
+	import Partners from '#lib/components/partners.svelte';
+	import Testimonials from '#lib/components/testimonials.svelte';
+	import TalentPoolButton from '#lib/components/talentpool-button.svelte';
 
 	let mounted = false;
 
@@ -21,9 +22,10 @@
 			in:blur={{ delay: 50, duration: 300 }}
 		>
 			We connect <span
-				class="text-nowrap bg-gradient-to-br from-[#CD31FF] to-fuchsia-700 bg-clip-text text-transparent"
-				>top talent</span
-			> <br /> to the Industry.
+				class="bg-linear-to-br/srgb from-[#CD31FF] to-[#a21caf] bg-clip-text text-nowrap text-transparent"
+			>
+				top talent
+			</span> <br /> to the Industry.
 		</h1>
 		<p
 			class="mx-auto mt-5 max-w-2xl text-center text-base text-muted-foreground sm:text-lg md:text-xl"
@@ -43,7 +45,7 @@
 	</div>
 
 	<div
-		class="relative mx-auto mb-10 mt-32 grid max-w-6xl divide-y divide-zinc-800 border border-zinc-950 px-3 sm:px-6"
+		class="relative mx-auto mt-32 mb-10 grid max-w-6xl divide-y divide-zinc-800 border border-zinc-950 px-3 sm:px-6"
 		in:blur={{ delay: 50, duration: 700 }}
 	>
 		<div class="grid- grid divide-zinc-800 sm:grid-cols-2 sm:divide-x">
@@ -62,7 +64,7 @@
 					By fostering collaboration between academia and industry, we are accelerating Web3 innovation
 					and empowering a new generation of builders.
 				</p>
-				<Button href="/about" class="w-fit text-sm" variant="secondary">About Us</Button>
+				<Button href={resolve('/about')} class="w-fit text-sm" variant="secondary">About Us</Button>
 			</div>
 		</div>
 		<div class="grid divide-zinc-800 sm:grid-cols-2 sm:divide-x">
@@ -86,7 +88,9 @@
 					<span class="font-semibold">Compensation:</span>
 					<span>Up to €25 per hour</span>
 				</p>
-				<Button href="/projects" class="w-fit text-sm" variant="secondary">Projects</Button>
+				<Button href={resolve('/projects')} class="w-fit text-sm" variant="secondary">
+					Projects
+				</Button>
 			</div>
 			<div class="flex items-center justify-center p-4 sm:p-10">
 				<Key class="h-56 w-56 text-zinc-800 sm:h-64 sm:w-64 md:h-72 md:w-72" strokeWidth=".25" />
