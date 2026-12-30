@@ -1,23 +1,10 @@
 <script>
-	import Footer from '$lib/components/footer.svelte';
-	import Partners from '$lib/components/partners.svelte';
+	import Partners from '#lib/components/partners.svelte';
 	import { blur } from 'svelte/transition';
-	import {
-		ChevronRight,
-		Key,
-		Telescope,
-		Users,
-		Award,
-		Phone,
-		Briefcase,
-		Handshake,
-		Target,
-		Blocks
-	} from '@lucide/svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
-	import tbc from '$lib/img/tbc.svg';
-	import Faq from '$lib/components/faq.svelte';
-	import Testimonials from '$lib/components/testimonials.svelte';
+	import { Users, Award, Phone, Briefcase, Handshake, Target, Blocks } from '@lucide/svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import Faq from '#lib/components/faq.svelte';
+	import Testimonials from '#lib/components/testimonials.svelte';
 
 	let benefits = [
 		{
@@ -72,8 +59,10 @@
 		<Button
 			href="https://apply.tum-blockchain.com/industry-partner"
 			class="w-fit text-sm"
-			variant="secondary">Become a Partner</Button
+			variant="secondary"
 		>
+			Become a Partner
+		</Button>
 	</div>
 	<div class="order-2 mx-auto flex items-center justify-center sm:order-1">
 		<Blocks class="h-56 w-56 text-zinc-800 sm:h-64 sm:w-64 md:h-72 md:w-72" strokeWidth=".25" />
@@ -97,7 +86,7 @@
 		Blocksprint enables partners to attain high-quality solutions to their Web3-related problems.
 	</p>
 	<div class="grid grid-cols-1 gap-[1px] bg-zinc-900 sm:grid-cols-2 lg:grid-cols-3">
-		{#each benefits as benefit}
+		{#each benefits as benefit (benefit.title)}
 			<div class="items-left flex h-48 flex-col justify-between bg-zinc-950 p-9">
 				<div class="flex h-fit items-center justify-between">
 					<p class="text-xl font-medium">

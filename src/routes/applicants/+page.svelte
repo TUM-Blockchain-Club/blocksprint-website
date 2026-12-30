@@ -1,28 +1,17 @@
 <script>
-	import Footer from '$lib/components/footer.svelte';
-	import Partners from '$lib/components/partners.svelte';
 	import { blur } from 'svelte/transition';
 	import {
-		ChevronRight,
-		Key,
 		Telescope,
 		Users,
-		Award,
-		Phone,
 		Briefcase,
-		Handshake,
-		Target,
-		Blocks,
 		GraduationCap,
 		HandCoins,
 		PocketKnife,
 		Rocket
 	} from '@lucide/svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
-	import tbc from '$lib/img/tbc.svg';
-	import Faq from '$lib/components/faq.svelte';
-	import Timeline from '$lib/components/timeline.svelte';
-	import { onMount } from 'svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import Faq from '#lib/components/faq.svelte';
+	import Timeline from '#lib/components/timeline.svelte';
 	let milestones = [
 		{
 			date: 'Apr 22, 2026',
@@ -79,31 +68,10 @@
 			icon: Briefcase
 		}
 	];
-
-	let mounted = false;
-	let gradientAngle = 0;
-
-	onMount(() => {
-		mounted = true;
-
-		// Set up the animation loop for the gradient rotation
-		const animateGradient = () => {
-			gradientAngle = (gradientAngle + 1) % 360;
-			requestAnimationFrame(animateGradient);
-		};
-
-		// Start the animation
-		const animation = requestAnimationFrame(animateGradient);
-
-		// Clean up on component unmount
-		return () => {
-			cancelAnimationFrame(animation);
-		};
-	});
 </script>
 
 <div
-	class="mx-auto grid max-w-6xl gap-10 px-3 pb-32 pt-10 sm:grid-cols-2 sm:px-6"
+	class="mx-auto grid max-w-6xl gap-10 px-3 pt-10 pb-32 sm:grid-cols-2 sm:px-6"
 	in:blur={{ delay: 50, duration: 300 }}
 >
 	<div class="order-1 flex flex-col gap-5 sm:order-2">
@@ -116,8 +84,10 @@
 		<Button
 			href="https://apply.tum-blockchain.com/talent-pool"
 			class="w-fit text-sm"
-			variant="secondary">Apply for TalentPool</Button
+			variant="secondary"
 		>
+			Apply for TalentPool
+		</Button>
 	</div>
 	<div class="order-2 flex items-center justify-center sm:order-1">
 		<GraduationCap
@@ -171,21 +141,27 @@
 							href="https://www.instagram.com/tumblockchain/"
 							target="_blank"
 							rel="noopener"
-							class="text-muted-foreground hover:underline">Instagram</a
-						>,
+							class="text-muted-foreground hover:underline"
+						>
+							Instagram
+						</a>,
 						<a
 							href="https://www.linkedin.com/company/tum-blockchain-club/"
 							target="_blank"
 							rel="noopener"
-							class="text-muted-foreground hover:underline">LinkedIn</a
+							class="text-muted-foreground hover:underline"
 						>
+							LinkedIn
+						</a>
 						and
 						<a
 							href="https://x.com/tbc_munich"
 							target="_blank"
 							rel="noopener"
-							class="text-muted-foreground hover:underline">X</a
-						> 😉
+							class="text-muted-foreground hover:underline"
+						>
+							X
+						</a> 😉
 					</li>
 				</ul>
 			</div>
@@ -204,7 +180,7 @@
 		from the inside and work on cutting-edge problems.
 	</p>
 	<div class="grid grid-cols-1 gap-[1px] bg-zinc-900 sm:grid-cols-2 lg:grid-cols-3">
-		{#each benefits as benefit}
+		{#each benefits as benefit (benefit.title)}
 			<div class="items-left flex h-48 flex-col justify-between bg-zinc-950 p-9">
 				<div class="flex h-fit items-center justify-between">
 					<p class="text-xl font-medium">

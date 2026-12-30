@@ -1,20 +1,20 @@
 <script>
-	import bosch from '$lib/img/bosch.svg';
-	import deloitte from '$lib/img/deloitte.svg';
-	import solanabeach from '$lib/img/solanabeach.svg';
-	import superteamgermany from '$lib/img/superteamgermany.svg';
-	import wmdatenservice from '$lib/img/wmdatenservice.svg';
-	import munichre from '$lib/img/munichre.svg';
-	import boersestuttgart from '$lib/img/boersestuttgart.svg';
-	import stakingfacilities from '$lib/img/stakingfacilities.svg';
+	import bosch from '#lib/img/bosch.svg';
+	import deloitte from '#lib/img/deloitte.svg';
+	import solanabeach from '#lib/img/solanabeach.svg';
+	import superteamgermany from '#lib/img/superteamgermany.svg';
+	import wmdatenservice from '#lib/img/wmdatenservice.svg';
+	import munichre from '#lib/img/munichre.svg';
+	import boersestuttgart from '#lib/img/boersestuttgart.svg';
+	import stakingfacilities from '#lib/img/stakingfacilities.svg';
 	import Marquee from 'svelte-fast-marquee';
-	import hauck from '$lib/img/hauck.svg';
-	import rolandberger from '$lib/img/rolandberger.svg';
-	import pwc from '$lib/img/pwc.svg';
-	import bitvavo from '$lib/img/bitvavo.svg';
-	import herita from '$lib/img/herita.svg';
-	import spacecomputer from '$lib/img/space_computer.svg';
-	import dgnexolution from '$lib/img/dg_nexolution.svg';
+	import hauck from '#lib/img/hauck.svg';
+	import rolandberger from '#lib/img/rolandberger.svg';
+	import pwc from '#lib/img/pwc.svg';
+	import bitvavo from '#lib/img/bitvavo.svg';
+	import herita from '#lib/img/herita.svg';
+	import spacecomputer from '#lib/img/space_computer.svg';
+	import dgnexolution from '#lib/img/dg_nexolution.svg';
 </script>
 
 <div class="mx-auto mt-32 max-w-6xl px-3 sm:px-6">
@@ -25,10 +25,10 @@
 </div>
 <div class="relative mx-auto max-w-6xl">
 	<div
-		class="pointer-events-none absolute left-0 z-10 h-full w-16 bg-gradient-to-r from-background to-transparent sm:w-32 md:w-64"
+		class="pointer-events-none absolute left-0 z-10 h-full w-16 bg-linear-to-r from-background to-transparent sm:w-32 md:w-64"
 	></div>
 	<div
-		class="pointer-events-none absolute right-0 z-10 h-full w-16 bg-gradient-to-l from-background to-transparent sm:w-32 md:w-64"
+		class="pointer-events-none absolute right-0 z-10 h-full w-16 bg-linear-to-l from-background to-transparent sm:w-32 md:w-64"
 	></div>
 
 	<Marquee gap="70px" speed={50}>
@@ -46,6 +46,6 @@
 		<img src={solanabeach} alt="Solanabeach" class="mx-auto h-4 sm:h-8" />
 		<img src={herita} alt="Herita" class="mx-auto h-4 sm:h-8" />
 		<img src={spacecomputer} alt="SpaceComputer" class="mx-auto h-4 sm:h-8" />
-	 	<img src={dgnexolution} alt="DG nexolution" class="mx-auto h-4 sm:h-8" />
+		<img src={dgnexolution} alt="DG nexolution" class="mx-auto h-4 sm:h-8" />
 	</Marquee>
 </div>

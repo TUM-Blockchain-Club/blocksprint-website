@@ -1,5 +1,5 @@
 <script>
-	import * as Accordion from '$lib/components/ui/accordion';
+	import * as Accordion from '#lib/components/ui/accordion/index.js';
 	let { category = 'partners' } = $props();
 </script>
 
@@ -111,9 +111,9 @@
 				<p class="text-sm">
 					To reach out to us, you can either fill out the contact form on our website to leave your
 					email, and we will get back to you promptly. Alternatively, you can directly email us at
-					<a href="mailto:industry@tum-blockchain.com" class="hover:underline"
-						>industry@tum-blockchain.com</a
-					> for any inquiries or further information regarding partnerships and projects.
+					<a href="mailto:industry@tum-blockchain.com" class="hover:underline">
+						industry@tum-blockchain.com
+					</a> for any inquiries or further information regarding partnerships and projects.
 				</p>
 			</Accordion.Content>
 		</Accordion.Item>

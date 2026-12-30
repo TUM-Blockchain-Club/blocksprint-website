@@ -11,16 +11,16 @@
 				<Rocket class="h-4 w-4" />
 				<p>{tag}</p>
 			</div>
-			<h2 class="font-display mt-8 text-balance text-center text-3xl font-medium md:text-left">
+			<h2 class="font-display mt-8 text-center text-3xl font-medium text-balance md:text-left">
 				{title}
 			</h2>
-			<p class="mt-3 max-w-md text-pretty text-center text-lg text-muted-foreground md:text-left">
+			<p class="mt-3 max-w-md text-center text-lg text-pretty text-muted-foreground md:text-left">
 				{subtitle}
 			</p>
 		</div>
 
 		<div class="mx-auto w-fit md:mx-0">
-			{#each milestones as milestone, index}
+			{#each milestones as milestone, index (milestone.title)}
 				<div class="flex items-start space-x-4">
 					<!-- Circle and Vertical Line -->
 					<div class="flex flex-col items-center">

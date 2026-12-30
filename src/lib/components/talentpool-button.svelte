@@ -1,6 +1,6 @@
 <script>
 	import { ChevronRight } from '@lucide/svelte';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 	import { onMount } from 'svelte';
 
 	let gradientAngle = 0;
@@ -28,7 +28,7 @@
 		variant="ghost"
 		class="relative z-10 flex gap-1 hover:bg-zinc-900"
 	>
-		<p class="bg-gradient-to-r from-zinc-50 to-zinc-400 bg-clip-text text-transparent">
+		<p class="bg-linear-to-r from-zinc-50 to-zinc-400 bg-clip-text text-transparent">
 			Apply for TalentPool
 		</p>
 		<ChevronRight class="h-5 w-5" />
